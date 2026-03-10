@@ -252,7 +252,8 @@ POT_CONFIG = {
         "P2": {"default": "POT"}
     },
     "pocket": {
-        "P1": {"default": "POT"}
+        "P1": {"default": "POT"},
+        "P2": {"default": "MULTIPOS"}
     },
     "st16": {
         "P1": {"default": "POT"},
