@@ -633,12 +633,15 @@ SWITCH_CONFIG = {
     },
     "pocket": {
         # left side
-        "SA": { "default": "2POS", "display": [ 0, 0 ] },
-        "SB": { "default": "3POS",   "display": [ 0, 1 ] },
-        "SE": { "default": "TOGGLE",   "display": [ 0, 2 ] },
+        "SA": { "default": "2POS", "display": [ 0, 1 ] },
+        "SB": { "default": "3POS",   "display": [ 0, 2 ] },
+        "SF": { "default": "TOGGLE",   "display": [0, 3 ]},
+        "SE": { "default": "TOGGLE",   "display": [ 0, 0 ] },
         # right side
-        "SD": { "default": "2POS",   "display": [ 1, 0 ] },
+        "SD": { "default": "2POS",   "display": [ 1, 2 ] },
         "SC": { "default": "3POS", "display": [ 1, 1 ] },
+        "SG": { "default": "TOGGLE", "display": [ 1, 0 ]},
+        "SH": { "default": "NONE", "display": [ 1, 3 ]},
     },
 }
 
